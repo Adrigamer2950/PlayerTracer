@@ -16,7 +16,7 @@ hangar-publish-plugin = "0.1.4"
 run-server = "3.2.0"
 
 # Database drivers
-h2 = "2.5.252"
+h2 = "2.6.260"
 sqlite = "3.55.0.0"
 mysql = "26.10.0"
 mariadb = "4.0.0"
